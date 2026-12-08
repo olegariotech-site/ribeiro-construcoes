@@ -1,0 +1,167 @@
+[
+  {
+    "path": "assets/images/01-fachada-ribeiro.webp",
+    "sha256": "dc4c80d0174a6fe420ade619bf20d77793cedf77eed986c0a42d72cba76a7d63",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/02-expositor-hidraulica.webp",
+    "sha256": "347f787923ce155c7542c432d852af374109152669f76e8fcb019af1909b4e28",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/03-conexoes-pvc.webp",
+    "sha256": "5738ee9619c7a0c2eaf64fbf4228a3b5fdc8c177ad19e8b5d674d808c54ddea0",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/04-expositor-discos-eda.webp",
+    "sha256": "30f33dbb8dccf7c1e18e2418d5ea90a178fa1d4c27778649c26b44bed8462512",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/05-estoque-tubos-pvc.webp",
+    "sha256": "7bccc43a25ab8b3aa6019df0e59db6274d7fc3e83498f96cb2c4ebe34e9aa02b",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/06-expositor-tintas.webp",
+    "sha256": "75a4810a1259dba07cc8931535b0c4be3b05d1b31f67a18ac96d2ec2108e5879",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/07-blocos-tijolos.webp",
+    "sha256": "a5e05da432ff0e484340102cea6e4c75de37d396255eecfa79d8348490fbdd9c",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/08-expositor-tigre.webp",
+    "sha256": "0be1ee779fcf361611404a3a11831efec8c0d8ac86ecb21a23e09581200c068b",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/09-expositor-acessorios-eda.webp",
+    "sha256": "7aa0f8f614b986e2fc830616b45ae391d7aa648fd6880d38eac7a65a29c00246",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/10-expositor-mestre-tigre.webp",
+    "sha256": "59d01f52055c2b5b220d975e86cd90578701db0c30e391558ecbad1dda2d024d",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/11-cimentos-argamassas.webp",
+    "sha256": "41603520a47176996acb5f26d247a1700725436c3b059bd731c8fa60a147482c",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/12-cobre-hidraulica.webp",
+    "sha256": "ae8c6d30f056d3857c3a66185a287720152e8387c235a6ed47223639092147a1",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/13-tintas-spray-acessorios.webp",
+    "sha256": "8fe54969e55be79632185542471211ce9972bbe2b06b8b21251b42e9abea4054",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/14-produtos-piscina.webp",
+    "sha256": "e39ec93f5aa89150115f68abb3af8e3750ae75dc54f9664ce69d4f08591833d8",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/15-prateleira-tintas.webp",
+    "sha256": "a968a054d5ca07d442de073b351bfe3fa2b916a31f752e1c0b3e4a0199379162",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/16-parafusos-ferragens.webp",
+    "sha256": "331f9a31e4ace6bca2b4fa069eb9c7e92cdfac5ba9ca059d4ca43a30c09b3b08",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/17-argamassas-quartzolit.webp",
+    "sha256": "a6504d08f7b6800ef74791ae2d97bcb30de96caec24d75799fccaedb4533f784",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/18-selantes-adesivos-pu.webp",
+    "sha256": "e3e8b5b031089896eeab09189e86b6655ca76a5a9e93229e3cdb15a026b25d41",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/19-ferramentas-manuais.webp",
+    "sha256": "2e5da0ee0d596e9315266f2f4dfddeb8a79677981dd5db2928e59b7e6fcad33c",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/20-caixa-dagua-cimentos.webp",
+    "sha256": "98a4079bed633c6f1d2bbd7fe557009ff37f23a3bfc78d25c7e74c6d0e6a4fee",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/21-ar-condicionado.webp",
+    "sha256": "243a2df733ac22946e96e693219951a825ecb32fa4eb9df0e6e4eb08a7a7547c",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/22-expositores-fios-cabos.webp",
+    "sha256": "3b6ea8c7aa96a533ece041de0241121f84eccdb4cc22dc6a8c15c84f33390680",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/23-tintas-montecor.webp",
+    "sha256": "7ccf4b834abb44a27ed2a99e0e09bec2b6096742c9fa5c9e69daee748a87d90a",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/24-acessorios-hidraulicos.webp",
+    "sha256": "75e2d318adafad6608046d74ae7888afab12946ec3b27211e14cec85abf97b22",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/25-estoque-cimento-votoran.webp",
+    "sha256": "6f201e9fbeae8bb86679e5862d147fbfb4fead7f445c16ed6275b24174acfc6a",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/26-desempenadeiras-construcao.webp",
+    "sha256": "81ec58896c35e95b5ac8953e9c045a2c0199812a628266d060e1eb838875e347",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/27-luvas-e-acessorios-protecao.webp",
+    "sha256": "c971992f91d28e0b13a27aaa25281779597c48160b60c27c041eaf18afb9c07d",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/28-tintas-e-impermeabilizantes.webp",
+    "sha256": "671aed4be7afc1daa43fcc99b18d86a247583dfcdfbc57371a90734f7cde167c",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/bianca-nativo-ribeiro.webp",
+    "sha256": "ebe06a3997b3798bc1e0b2d40a6ad1ea3f2b0435a244dfb22341945b8b231ba1",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/favicon-ribeiro-192.png",
+    "sha256": "aec51ee2d1a7cf485f3e9a61f60030f18a4b1374dfa3a90a0aa917c0dd4b0204",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/favicon-ribeiro-512.png",
+    "sha256": "ff2c2696d259ab888eeeaa25887498c631f3af839dae6fb41f97b9d2d16aabfc",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/logo-ribeiro-construcoes-master.png",
+    "sha256": "eece0de692ccd8fd81f0d314c481fbedef6ddb9e0a7871e242f9aa8d7119004f",
+    "unchanged": true
+  },
+  {
+    "path": "assets/images/logo-ribeiro-construcoes.webp",
+    "sha256": "fc1170d848a53927478e938035de87443fa28b6673fdda66a4a0c2b61bcab590",
+    "unchanged": true
+  }
+]

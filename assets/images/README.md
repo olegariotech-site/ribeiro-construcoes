@@ -1,18 +1,22 @@
 # Imagens — Ribeiro Construções
 
-V0.3 — demonstração comercial da OLEGARIO TECH.
+## Originais preservados
 
-## Identidade e história
-- logo-ribeiro-construcoes.webp — proposta de marca no cabeçalho e rodapé.
-- logo-ribeiro-construcoes-master.png — arquivo mestre.
-- favicon-ribeiro-192.png e favicon-ribeiro-512.png — ícones.
-- bianca-nativo-ribeiro.webp — retrato ilustrativo recriado digitalmente.
+- `01` a `28`: os 28 arquivos numerados da V0.3, sem alteração de bytes.
+- `bianca-nativo-ribeiro.webp`: retrato institucional ilustrativo recriado digitalmente, sem alteração.
+- `logo-ribeiro-construcoes.webp`, arquivo mestre PNG e dois favicons: identidade original preservada.
+- `01` a `10`: composições geradas com IA; não representam estoque, marcas ou condições reais sem confirmação.
+- `11` a `28`: fotografias de referência com tratamento de imagem.
+- A fachada, o retrato e as imagens ilustrativas exigem homologação. As ressalvas permanecem na interface.
 
-## Vitrine
-- 01 — fachada ilustrativa na abertura.
-- 02 a 28 — galeria de 27 imagens organizada em oito departamentos.
-- 01 a 10 — composições geradas com IA; não representam estoque, marcas ou condições reais sem confirmação.
-- 11 a 28 — fotografias de referência com tratamento de imagem.
-- Todas as imagens da galeria usam caminhos relativos e carregamento lazy; as três imagens de abertura usam carregamento eager.
+## V0.4 — exibição otimizada
 
-A marca recriada, o retrato dos proprietários e as imagens ilustrativas exigem homologação. Confirmar autorização de uso, disponibilidade de produtos, telefone da fachada e horários antes da publicação comercial. A demonstração mantém noindex,nofollow.
+`optimized/` contém derivados das mesmas imagens, com proporções preservadas e sem elementos novos:
+
+- 29 versões WebP (até 768 px de largura e 1152 px de altura).
+- Uma versão WebP maior da fachada e duas versões AVIF responsivas, com fallback WebP.
+- Duas versões pequenas do logotipo (96 e 192 px).
+
+As miniaturas e fotografias de seção usam os derivados; a ampliação continua apontando para os originais. Apenas a fachada de abertura usa `loading="eager"` e prioridade alta. As demais fotografias usam lazy loading e dimensões explícitas.
+
+Os SHA-256 dos 33 ativos originais estão em `docs/v04/preserved-assets.json`. Não há substituição ou remoção dos originais.

@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-08T17:27:16.692Z",
+  "url": "http://127.0.0.1:4173/",
+  "matrix": [
+    {
+      "browser": "chromium",
+      "version": "143.0.7499.4",
+      "width": 360,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "version": "143.0.7499.4",
+      "width": 390,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "version": "143.0.7499.4",
+      "width": 768,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "version": "143.0.7499.4",
+      "width": 1366,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "version": "143.0.7499.4",
+      "width": 1920,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 360,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 390,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 768,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 1366,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 1920,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "width": 360,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "width": 390,
+      "height": 844,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "width": 768,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "width": 1366,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "width": 1920,
+      "height": 900,
+      "pass": true,
+      "overflowSamples": 22,
+      "consoleErrors": 0,
+      "brokenResponses": 0,
+      "flows": [
+        "search accents/case/empty",
+        "8 department quote + deduplication",
+        "WhatsApp URL intercepted, no external request",
+        "required field validation",
+        "8 native details + 8 lightbox keyboard/focus round-trips",
+        "all local references 200",
+        "strategy dialog"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "chromium skip link",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "chromium hero parallax",
+      "pass": true,
+      "data": "matrix(1, 0, 0, 1, 0, 24.6)"
+    },
+    {
+      "name": "chromium photograph parallax",
+      "pass": true,
+      "data": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, 0, 6.8)"
+      }
+    },
+    {
+      "name": "chromium scroll progress",
+      "pass": true,
+      "data": "matrix(0.235154, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "chromium sticky photo and active timeline",
+      "pass": true,
+      "data": {
+        "before": 120,
+        "after": 120
+      }
+    },
+    {
+      "name": "chromium reduced motion",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "chromium axe WCAG A/AA",
+      "pass": true,
+      "data": 0
+    },
+    {
+      "name": "chromium no JavaScript content/gallery/contact fallback",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "firefox skip link",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "firefox hero parallax",
+      "pass": true,
+      "data": "matrix(1, 0, 0, 1, 0, 24.6)"
+    },
+    {
+      "name": "firefox photograph parallax",
+      "pass": true,
+      "data": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, 0, 6.8)"
+      }
+    },
+    {
+      "name": "firefox scroll progress",
+      "pass": true,
+      "data": "matrix(0.23579, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "firefox sticky photo and active timeline",
+      "pass": true,
+      "data": {
+        "before": 120,
+        "after": 120
+      }
+    },
+    {
+      "name": "firefox reduced motion",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "firefox axe WCAG A/AA",
+      "pass": true,
+      "data": 0
+    },
+    {
+      "name": "firefox no JavaScript content/gallery/contact fallback",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "webkit skip link",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "webkit hero parallax",
+      "pass": true,
+      "data": "matrix(1, 0, 0, 1, 0, 24.5)"
+    },
+    {
+      "name": "webkit photograph parallax",
+      "pass": true,
+      "data": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, 0, 6.7)"
+      }
+    },
+    {
+      "name": "webkit scroll progress",
+      "pass": true,
+      "data": "matrix(0.235664, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "webkit sticky photo and active timeline",
+      "pass": true,
+      "data": {
+        "before": 120.421875,
+        "after": 120
+      }
+    },
+    {
+      "name": "webkit reduced motion",
+      "pass": true,
+      "data": true
+    },
+    {
+      "name": "webkit axe WCAG A/AA",
+      "pass": true,
+      "data": 0
+    },
+    {
+      "name": "webkit no JavaScript content/gallery/contact fallback",
+      "pass": true,
+      "data": true
+    }
+  ],
+  "limitations": [
+    "Touch is browser emulation; physical Android/iOS homologation is pending.",
+    "Local development measurements do not certify production network latency."
+  ],
+  "browserFallback": "Connected Edge could not reach localhost:4173 (ERR_CONNECTION_REFUSED). Local Playwright used for the requested three-engine validation.",
+  "pass": true
+}

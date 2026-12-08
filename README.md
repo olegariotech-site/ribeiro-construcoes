@@ -1,31 +1,39 @@
 # Ribeiro Construções
 
-Site institucional e catálogo digital da Ribeiro Construções, em Valinhos/SP.
+Site institucional e catálogo digital demonstrativo da Ribeiro Construções, Valinhos/SP, desenvolvido pela **OLEGARIO TECH**.
 
-Desenvolvido pela **OLEGARIO TECH**.
+## V0.4 — Industrial Experience
 
-## Estado atual
+Evolução da V0.3, base `c445d101bbf0ebbca7fd136d755b396306d08bcd`. Implementação na branch `feat/ribeiro-v04-industrial-experience`, aguardando revisão independente e autorização de integração/publicação.
 
-- V0.2 — demonstração comercial para homologação.
-- Página inicial responsiva em arquivo único (`index.html`).
-- Logotipo e imagens de referência incorporados ao HTML.
-- História institucional baseada no texto fornecido pela empresa.
-- Catálogo demonstrativo por departamentos.
-- Preparação de orçamento via WhatsApp, iniciada somente por ação do visitante.
-- Sem Analytics, Tag Manager, pixels ou armazenamento de dados.
-- `noindex, nofollow` mantido durante a homologação.
+- Abertura fotográfica, tipografia monumental e parallax em camadas, sem introdução bloqueante.
+- Oito departamentos com composição editorial alternada, busca, galerias expansíveis e trilhos horizontais nativos.
+- Ampliação em diálogo acessível, teclas direcionais, Escape e retorno do foco; links originais preservados como fallback.
+- História integral de Bianca e Nativo com retrato sticky em desktop e marcos de 2011, 2021 e 2025.
+- Orçamento e contatos existentes preservados; o WhatsApp depende de ação do visitante.
+- CSS, IntersectionObserver, requestAnimationFrame e Web Animations API; sem dependências externas no site.
+- Conteúdo visível por padrão, reduced motion e alternativa de contato sem JavaScript.
+- Os 29 originais fotográficos/ilustrativos e quatro ativos de identidade continuam idênticos à V0.3. Derivados de exibição em `assets/images/optimized/` reduzem o download.
+- `noindex,nofollow`; sem Analytics, GTM, Meta Pixel ou armazenamento de dados.
 
-## Antes da publicação definitiva
+## Estrutura
 
-1. Homologar história, endereço, telefone, horários e informações comerciais com Bianca e Nativo.
-2. Confirmar a divergência entre os horários exibidos no Perfil da Empresa no Google e no Instagram.
-3. Substituir imagens de referência pelas fotografias originais autorizadas.
-4. Definir domínio próprio e revisar SEO técnico, páginas por departamento, sitemap, robots.txt e dados estruturados.
-5. Preparar página 404 e informações de privacidade/cookies conforme os recursos efetivamente ativados.
-6. Ativar medição ou mídia paga somente após autorização e configuração apropriada.
+| Caminho | Responsabilidade |
+| --- | --- |
+| `index.html` | Conteúdo semântico e composição, preservados a partir da V0.3 |
+| `assets/css/industrial.css` | Tokens, composição responsiva, galeria e reduced motion |
+| `assets/js/commerce.js` | Busca, orçamento, painel estratégico e ampliação |
+| `assets/js/motion.js` | Revelação progressiva, máscaras, parallax, linha do tempo e progresso |
+| `assets/images/` | Originais preservados, logotipo e favicons |
+| `assets/images/optimized/` | Derivados WebP/AVIF; não alteram o conteúdo das fotografias |
+| `docs/v04/` | Parecer, medições e evidências de validação |
 
-## Publicação
+Servir localmente com `python3 -m http.server 4173` e abrir `http://localhost:4173/`.
 
-O GitHub Pages será configurado após revisão e integração da versão aprovada na branch principal.
+[Relatório V0.4 e comparação com a V0.3](docs/v04/RELATORIO.md).
 
-**Demonstração não oficial.** Conteúdo sujeito à homologação dos responsáveis pela Ribeiro Construções.
+## Homologação comercial
+
+Confirmar história, endereço, telefone, autorização das imagens e horários com Bianca e Nativo. As divergências de horários entre Instagram e Perfil Google permanecem explicitadas no painel estratégico. Fotos ilustrativas geradas por IA não certificam estoque, marcas ou condições atuais. Não há preços ou disponibilidade inventados.
+
+O GitHub Pages existente permanece na V0.3 até autorização expressa da direção. A V0.4 não faz merge ou publicação automática. O commit base e os originais permitem rollback.

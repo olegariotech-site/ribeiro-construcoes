@@ -1,0 +1,41 @@
+{
+  "runningAnimations": [
+    {
+      "target": "department-info",
+      "keyframes": [
+        {
+          "opacity": "0",
+          "transform": "translateY(32px)"
+        },
+        {
+          "opacity": "1",
+          "transform": "translateY(0px)"
+        }
+      ]
+    },
+    {
+      "target": "department-photo",
+      "keyframes": [
+        {
+          "clipPath": "inset(0px 0px 100%)"
+        },
+        {
+          "clipPath": "inset(0px 0px 0%)"
+        }
+      ]
+    },
+    {
+      "target": "department-photo",
+      "keyframes": [
+        {
+          "clipPath": "inset(0px 0px 100%)"
+        },
+        {
+          "clipPath": "inset(0px 0px 0%)"
+        }
+      ]
+    }
+  ],
+  "maskAndRevealReturnToVisibleState": true,
+  "motionScriptFailureRetainsContentAndSearch": true
+}

@@ -1,0 +1,9 @@
+{
+  "browser": "Chromium",
+  "viewport": 390,
+  "hasTouch": true,
+  "method": "CDP Input.dispatchTouchEvent (native touch event emulation)",
+  "galleryOpenedByTap": true,
+  "nativeHorizontalSwipeScrollLeft": 284,
+  "externalAppsOpened": false
+}
