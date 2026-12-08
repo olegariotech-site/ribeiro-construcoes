@@ -1,20 +1,22 @@
 # Imagens — Ribeiro Construções
 
-Esta pasta recebe os arquivos visuais oficiais e otimizados do site.
+Assets visuais do site institucional da Ribeiro Construções.
 
-## Arquivos preparados para enviar
+## Identidade visual
 
-- `logo-ribeiro-construcoes.webp` — versão otimizada para uso no site.
+- `logo-ribeiro-construcoes.webp` — versão otimizada usada no cabeçalho e na seção institucional.
 - `logo-ribeiro-construcoes-master.png` — arquivo mestre em PNG.
-- `favicon-ribeiro-512.png` — ícone em 512 × 512.
-- `favicon-ribeiro-192.png` — ícone em 192 × 192.
+- `favicon-ribeiro-192.png` — ícone de navegador/dispositivo.
+- `favicon-ribeiro-512.png` — ícone em alta resolução e Apple Touch Icon.
 
-## Como adicionar
+## Uso no site
 
-1. Baixe os quatro arquivos preparados pela OLEGARIO TECH.
-2. Abra a pasta `assets/images` no GitHub.
-3. Clique em **Add file → Upload files**.
-4. Arraste os quatro arquivos para a área de envio.
-5. Faça o commit na branch `main` com a mensagem `assets: add Ribeiro logo and favicons`.
+As referências são relativas à raiz do projeto e funcionam no GitHub Pages:
 
-**Importante:** enviar os arquivos para esta pasta não altera automaticamente o site publicado. A próxima atualização do `index.html` fará a integração visual, após revisão e homologação da marca.
+- `assets/images/logo-ribeiro-construcoes.webp`
+- `assets/images/favicon-ribeiro-192.png`
+- `assets/images/favicon-ribeiro-512.png`
+
+## Observação
+
+A proposta de logotipo foi recriada digitalmente a partir da referência visual disponibilizada pela empresa. A aprovação final da marca e o eventual fornecimento do arquivo vetorial original devem ser confirmados com Bianca e Nativo.
