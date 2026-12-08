@@ -5,8 +5,8 @@
 .storygrid{display:grid;grid-template-columns:.82fr 1.18fr;gap:54px;align-items:center}
 .storycard{position:relative;overflow:hidden;min-height:440px;border-radius:20px;padding:36px;background:radial-gradient(circle at 90% 5%,#35436f 0%,#141b3a 42%,#090e24 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;box-shadow:0 22px 55px #10152d18}
 .storycard:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-130px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05;pointer-events:none}
-.storylogo{width:92px;height:92px;border-radius:18px;overflow:hidden;background:#050821;padding:4px;margin-bottom:28px;box-shadow:0 10px 28px #0004}
-.storylogo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.storyportrait{position:relative;z-index:1;width:100%;aspect-ratio:3/2;overflow:hidden;margin:0 0 24px;border-radius:14px;border:1px solid #ffffff30;box-shadow:0 14px 34px #0005;background:#10172f}
+.storyportrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
 .storyoverline{font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:800;color:#ffad69;margin:0 0 15px}
 .storyquote{font-size:clamp(26px,3vw,38px);font-weight:900;line-height:1.12;letter-spacing:-1.2px;max-width:390px}
 .storynames{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:18px;font-weight:800}
@@ -25,7 +25,7 @@
 .storylink span{font-size:20px;transition:transform .16s}
 .storylink:hover span{transform:translateX(4px)}
 @media(max-width:900px){.storygrid{grid-template-columns:1fr 1fr;gap:28px}.storycard{min-height:410px;padding:27px}}
-@media(max-width:650px){.storygrid{grid-template-columns:1fr;gap:25px}.storycard{min-height:320px;padding:25px}.storylogo{width:70px;height:70px;margin-bottom:19px}.storyquote{font-size:29px}.storycontent h2{font-size:32px}.storycontent .storylead{font-size:15px}.milestone{gap:11px;padding:11px}.milestone>span{width:52px;height:39px}}
+@media(max-width:650px){.storygrid{grid-template-columns:1fr;gap:25px}.storycard{min-height:320px;padding:25px}.storyportrait{margin-bottom:19px;border-radius:12px}.storyquote{font-size:29px}.storycontent h2{font-size:32px}.storycontent .storylead{font-size:15px}.milestone{gap:11px;padding:11px}.milestone>span{width:52px;height:39px}}
 @media(max-width:900px){.hero-inner{gap:28px;padding:50px 0}.navlinks{gap:14px;font-size:12px}.catalog{grid-template-columns:repeat(2,1fr)}.trustgrid{grid-template-columns:repeat(2,1fr)}.mosaic{height:290px}.quote-grid{gap:30px}.hero h1{letter-spacing:-2px}}@media(max-width:650px){.wrap{width:calc(100% - 32px)}.demo{font-size:9px;letter-spacing:.5px}.demo button{font-size:9px;letter-spacing:.2px}.nav{min-height:68px;gap:9px}.brand img{width:43px;height:43px}.brand strong{font-size:15px}.brand small{font-size:8px;letter-spacing:1.1px}.navlinks{display:none}.nav .btn{font-size:11px;padding:10px 12px;min-height:39px}.nav .btn svg{display:none}.hero-inner{grid-template-columns:1fr;gap:27px;padding:40px 0 32px}.hero h1{font-size:50px;letter-spacing:-2.2px;margin:16px 0}.hero p{font-size:15px;margin-bottom:20px}.hero .btn{font-size:12px;padding:12px 14px;min-height:45px}.mosaic{height:245px}.photofoot{padding:12px 3px 1px}.photofoot b{font-size:12px}.photofoot small{font-size:9px}.trustgrid{gap:18px 12px;padding:21px 0}.trustitem{gap:8px}.trustitem svg{width:22px;height:22px}.trustitem b{font-size:12px}.trustitem small{font-size:10px}.section{padding:44px 0}.headrow{align-items:stretch;flex-direction:column;gap:16px;margin-bottom:18px}.catalog{gap:9px}.cat{padding:15px 12px;min-height:189px}.cat h3{font-size:15px}.cat p{font-size:12px}.cat .symbol{width:41px;height:41px;margin-bottom:12px}.quote{padding:42px 0}.quote-grid,.visit{grid-template-columns:1fr;gap:20px}.formcard{padding:19px}.visit>div{padding:20px}.float{bottom:13px;right:13px;padding:12px}.float span{display:none}.footer{padding-bottom:68px}.comparison{grid-template-columns:1fr}.modalbody{padding:18px}.modalhead{padding:20px}.modalhead h2{font-size:22px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style><link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-ribeiro-192.png"/><link rel="icon" type="image/png" sizes="512x512" href="assets/images/favicon-ribeiro-512.png"/><link rel="apple-touch-icon" sizes="512x512" href="assets/images/favicon-ribeiro-512.png"/></head><body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -36,7 +36,9 @@
 <section aria-label="Diferenciais" class="trust"><div class="wrap trustgrid"><div class="trustitem"><svg aria-hidden="true"><use href="#star"></use></svg><div><b>4,8 no Google</b><small>28 avaliações • referência de 08/12/2026</small></div></div><div class="trustitem"><svg aria-hidden="true"><use href="#truck"></use></svg><div><b>Entrega disponível</b><small>Consulte condições e região</small></div></div><div class="trustitem"><svg aria-hidden="true"><use href="#clock"></use></svg><div><b>Domingos e feriados*</b><small>Das 7h30 às 12h</small></div></div><div class="trustitem"><svg aria-hidden="true"><use href="#card"></use></svg><div><b>Facilidade no pagamento</b><small>Cartões e aproximação</small></div></div></div></section><section aria-labelledby="story-title" class="story section" id="historia">
 <div class="wrap storygrid">
 <div class="storycard">
-<div class="storylogo"><img alt="Logotipo oficial da Ribeiro Construções" src="assets/images/logo-ribeiro-construcoes.webp"/></div>
+<figure class="storyportrait">
+<img alt="Retrato institucional ilustrativo de Bianca e Nativo, proprietários da Ribeiro Construções" decoding="async" height="1024" loading="lazy" src="assets/images/bianca-nativo-ribeiro.webp" width="1536"/>
+</figure>
 <p class="storyoverline">Uma empresa construída em família</p>
 <div class="storyquote">“A base da Ribeiro é a nossa família para atender a sua.”</div>
 <div class="storynames"><span>Bianca</span><i>+</i><span>Nativo</span></div>
