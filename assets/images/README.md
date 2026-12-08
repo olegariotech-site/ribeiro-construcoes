@@ -1,20 +1,18 @@
 # Imagens — Ribeiro Construções
 
-Esta pasta recebe os arquivos visuais oficiais e otimizados do site.
+V0.3 — demonstração comercial da OLEGARIO TECH.
 
-## Arquivos preparados para enviar
+## Identidade e história
+- logo-ribeiro-construcoes.webp — proposta de marca no cabeçalho e rodapé.
+- logo-ribeiro-construcoes-master.png — arquivo mestre.
+- favicon-ribeiro-192.png e favicon-ribeiro-512.png — ícones.
+- bianca-nativo-ribeiro.webp — retrato ilustrativo recriado digitalmente.
 
-- `logo-ribeiro-construcoes.webp` — versão otimizada para uso no site.
-- `logo-ribeiro-construcoes-master.png` — arquivo mestre em PNG.
-- `favicon-ribeiro-512.png` — ícone em 512 × 512.
-- `favicon-ribeiro-192.png` — ícone em 192 × 192.
+## Vitrine
+- 01 — fachada ilustrativa na abertura.
+- 02 a 28 — galeria de 27 imagens organizada em oito departamentos.
+- 01 a 10 — composições geradas com IA; não representam estoque, marcas ou condições reais sem confirmação.
+- 11 a 28 — fotografias de referência com tratamento de imagem.
+- Todas as imagens da galeria usam caminhos relativos e carregamento lazy; as três imagens de abertura usam carregamento eager.
 
-## Como adicionar
-
-1. Baixe os quatro arquivos preparados pela OLEGARIO TECH.
-2. Abra a pasta `assets/images` no GitHub.
-3. Clique em **Add file → Upload files**.
-4. Arraste os quatro arquivos para a área de envio.
-5. Faça o commit na branch `main` com a mensagem `assets: add Ribeiro logo and favicons`.
-
-**Importante:** enviar os arquivos para esta pasta não altera automaticamente o site publicado. A próxima atualização do `index.html` fará a integração visual, após revisão e homologação da marca.
+A marca recriada, o retrato dos proprietários e as imagens ilustrativas exigem homologação. Confirmar autorização de uso, disponibilidade de produtos, telefone da fachada e horários antes da publicação comercial. A demonstração mantém noindex,nofollow.
