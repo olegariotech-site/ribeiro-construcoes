@@ -1,0 +1,3 @@
+const http=require('http'),fs=require('fs'),path=require('path');
+const root=path.resolve(__dirname,'../..');
+module.exports=()=>new Promise(resolve=>{let server=http.createServer((req,res)=>{let relative=decodeURIComponent(req.url.split('?')[0]);let file=path.join(root,relative==='/'?'index.html':relative);if(!file.startsWith(root+path.sep)){res.statusCode=403;return res.end('Forbidden');}try{let body=fs.readFileSync(file);res.setHeader('Content-Type',({'.html':'text/html;charset=utf-8','.css':'text/css','.js':'text/javascript','.webp':'image/webp','.png':'image/png'})[path.extname(file)]||'application/octet-stream');res.end(body)}catch{res.statusCode=404;res.end('Not found')}}).listen(4173,'127.0.0.1',()=>resolve(server))});

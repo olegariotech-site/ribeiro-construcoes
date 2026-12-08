@@ -1,0 +1,192 @@
+[
+  {
+    "path": "assets/css/industrial.css",
+    "bytes": 27068,
+    "sha256": "a0f937adfa7046540ab3b23c43673344ebe0ffc4b177fca6395ce4cb0dabb4a7"
+  },
+  {
+    "path": "assets/images/optimized/01-fachada-ribeiro-large.avif",
+    "bytes": 140126,
+    "sha256": "959022adb68e10517d34727a125c8933c79407d589710c481a31696f7a216d9d"
+  },
+  {
+    "path": "assets/images/optimized/01-fachada-ribeiro-large.webp",
+    "bytes": 229936,
+    "sha256": "0274af67ccb38d3f9790bb8adb0b3a8eeec7aab05d511a645fb5d50b382e1689"
+  },
+  {
+    "path": "assets/images/optimized/01-fachada-ribeiro.avif",
+    "bytes": 72205,
+    "sha256": "100fc4bcd3f33d3481cce203455b377c3ac78966226548644f2e8e6a76f78724"
+  },
+  {
+    "path": "assets/images/optimized/01-fachada-ribeiro.webp",
+    "bytes": 121546,
+    "sha256": "d01e92a8c0c5cd1cc3dfcbc6f3b41698b069e464f448e8c1716209704f6a8220"
+  },
+  {
+    "path": "assets/images/optimized/02-expositor-hidraulica.webp",
+    "bytes": 110982,
+    "sha256": "aa3a78a7750f0341f38215cd771d2ff35ee6eb052a1b8be7dd58067edfb60f14"
+  },
+  {
+    "path": "assets/images/optimized/03-conexoes-pvc.webp",
+    "bytes": 225854,
+    "sha256": "58beaae693586bab07bf0ca56abec18ad860633cca4a99990c0d0b73a11f192f"
+  },
+  {
+    "path": "assets/images/optimized/04-expositor-discos-eda.webp",
+    "bytes": 151868,
+    "sha256": "964344f70133ca1ac392a74e55451acb969d23b78f8be476442a97010eac354f"
+  },
+  {
+    "path": "assets/images/optimized/05-estoque-tubos-pvc.webp",
+    "bytes": 88930,
+    "sha256": "13c75d20e5149932ce3a9b935af36a063aa157817f25bbbd0b9619d3cbf05624"
+  },
+  {
+    "path": "assets/images/optimized/06-expositor-tintas.webp",
+    "bytes": 187452,
+    "sha256": "740f1160d4f3231a5de719308db21efb5492f2422a883607bca1af2af47b6b25"
+  },
+  {
+    "path": "assets/images/optimized/07-blocos-tijolos.webp",
+    "bytes": 93758,
+    "sha256": "74ee93b64da33d5a28dfeb7d792130ca9db0879f845985522425424818a870eb"
+  },
+  {
+    "path": "assets/images/optimized/08-expositor-tigre.webp",
+    "bytes": 170274,
+    "sha256": "8cc10485524b686036513d2a32b6331cca985b67f72a1d7747e84ceac96b1ab6"
+  },
+  {
+    "path": "assets/images/optimized/09-expositor-acessorios-eda.webp",
+    "bytes": 181574,
+    "sha256": "3158bcb5b970723a2edf710f6d8ca5678fa70c795ed1d39efe35568d2e131db7"
+  },
+  {
+    "path": "assets/images/optimized/10-expositor-mestre-tigre.webp",
+    "bytes": 140396,
+    "sha256": "19c05c491e69a08ae982fa3ed0660207269107ea4c07206503696490968eeb24"
+  },
+  {
+    "path": "assets/images/optimized/11-cimentos-argamassas.webp",
+    "bytes": 62272,
+    "sha256": "4f84e566979a478da1eb3f25b65d1f1a8cc8d56d03e99bb146560bb7e768c944"
+  },
+  {
+    "path": "assets/images/optimized/12-cobre-hidraulica.webp",
+    "bytes": 59996,
+    "sha256": "ab2754d7c7285f60e22ac44f78eb2c34bc0c3620622acb39178daaf4b2182654"
+  },
+  {
+    "path": "assets/images/optimized/13-tintas-spray-acessorios.webp",
+    "bytes": 86446,
+    "sha256": "42721ff81994fb60a37ac4b47e2fd87cbf77fd77fc27095dd5ea8c14e04feffc"
+  },
+  {
+    "path": "assets/images/optimized/14-produtos-piscina.webp",
+    "bytes": 46970,
+    "sha256": "724f455e3abb20f6ea143c5662e54744101d4d5cde6532c760503db6b5426752"
+  },
+  {
+    "path": "assets/images/optimized/15-prateleira-tintas.webp",
+    "bytes": 94670,
+    "sha256": "488b60aade1c94f7cefef50b26ada8fedf035f7aa74981e470ed975ad6e2685c"
+  },
+  {
+    "path": "assets/images/optimized/16-parafusos-ferragens.webp",
+    "bytes": 68000,
+    "sha256": "196b36bf3015f4550e8ce907326ef607aaabafa31359b05493f9e30d6b729544"
+  },
+  {
+    "path": "assets/images/optimized/17-argamassas-quartzolit.webp",
+    "bytes": 104674,
+    "sha256": "204b13086e7c8a7a1ae69ac6a49b61e74e39f6b3d5366dc1f01154bbba46e1b0"
+  },
+  {
+    "path": "assets/images/optimized/18-selantes-adesivos-pu.webp",
+    "bytes": 92326,
+    "sha256": "208728a80792c9856904dc8dab7a4777688799dd51d428482d4ded88fb591b39"
+  },
+  {
+    "path": "assets/images/optimized/19-ferramentas-manuais.webp",
+    "bytes": 48130,
+    "sha256": "80ede99b76c13cee00b96fafc794db8fbe5a2aad74e1179f66f86afeff22c6b8"
+  },
+  {
+    "path": "assets/images/optimized/20-caixa-dagua-cimentos.webp",
+    "bytes": 77230,
+    "sha256": "404a3f496527cc390c7005dbb03bd725486f8f04c3300c84abea5cb1c3cac86f"
+  },
+  {
+    "path": "assets/images/optimized/21-ar-condicionado.webp",
+    "bytes": 62886,
+    "sha256": "e39bae7d93093d5f63f1f8c7bf4dc7df7fd12ecc1d5f582f2d0d83d8aff87180"
+  },
+  {
+    "path": "assets/images/optimized/22-expositores-fios-cabos.webp",
+    "bytes": 77602,
+    "sha256": "30dfd2e0923e1533625c3fff7c82aaf4365cd8dfdf58eb8cc0075de5b10f0c0e"
+  },
+  {
+    "path": "assets/images/optimized/23-tintas-montecor.webp",
+    "bytes": 101164,
+    "sha256": "927dd5d286ec1153032ea627abf4a0f41f6f2526f7acfad4f792254658dc005c"
+  },
+  {
+    "path": "assets/images/optimized/24-acessorios-hidraulicos.webp",
+    "bytes": 128174,
+    "sha256": "259d58d1071ed63bc651a139c8d2ab57a731e8342b907ca2ea3ce55c739fe35b"
+  },
+  {
+    "path": "assets/images/optimized/25-estoque-cimento-votoran.webp",
+    "bytes": 60464,
+    "sha256": "051f8a5d98435f2d98bcdb232ce114e6a1c076a705d5355fdd198cb70aa990cd"
+  },
+  {
+    "path": "assets/images/optimized/26-desempenadeiras-construcao.webp",
+    "bytes": 63372,
+    "sha256": "7b331a19a6ee297fb741feb9e50b545584d2eb3598182fcf04d729805a69cb49"
+  },
+  {
+    "path": "assets/images/optimized/27-luvas-e-acessorios-protecao.webp",
+    "bytes": 109684,
+    "sha256": "654bbfbbffe9613d5abe27ae7d945883ebd3584f3ccb01ad995194c2e4a56c23"
+  },
+  {
+    "path": "assets/images/optimized/28-tintas-e-impermeabilizantes.webp",
+    "bytes": 79952,
+    "sha256": "1d691793f89984aa18d2bd94c06d1af7026e49fa80dd90dba635add9ba9f8588"
+  },
+  {
+    "path": "assets/images/optimized/bianca-nativo-ribeiro.webp",
+    "bytes": 42728,
+    "sha256": "70b48f5c464bcabdb3056424dcdcb02531d323da33b997393869186c0c2ee093"
+  },
+  {
+    "path": "assets/images/optimized/logo-ribeiro-192.webp",
+    "bytes": 3096,
+    "sha256": "e175c9260d26fd94182ca6f284ff68df691d936594b58beb9b4a6e3f61ebcf03"
+  },
+  {
+    "path": "assets/images/optimized/logo-ribeiro-96.webp",
+    "bytes": 1618,
+    "sha256": "db6a86081eb4368b54f959e8f6658ec7f7f3ff079a1e2c1d12dda77715784c7b"
+  },
+  {
+    "path": "assets/js/commerce.js",
+    "bytes": 4419,
+    "sha256": "74ba38dc9d98f3197f092558d2410dbeef124cb4188a4f2c25bca179f9818bbc"
+  },
+  {
+    "path": "assets/js/motion.js",
+    "bytes": 4055,
+    "sha256": "14514e3279fdaa587bd4276aa80e3473e9fffa8aad89c4ab2d636890e70b0e11"
+  },
+  {
+    "path": "index.html",
+    "bytes": 43431,
+    "sha256": "4160db15199e0c626c33485b2801f0c530cf62b16b52b6b9815d9caa3f6600cd"
+  }
+]
